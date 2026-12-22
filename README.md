@@ -86,6 +86,7 @@ This list is community-maintained and not affiliated with Anthropic.
 
 - [rattle-assure](https://github.com/EuanSmith2/rattle-assure) - Reports what a project's proofs rest on, such as unproved functions, axioms, and FFI, and catches weakened contracts between commits.
 - [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Lists what a person still has to review in a proved program and flags contracts that say less than they seem to.
+- [rattle-guard](https://github.com/Krshs90/rattle-guard) - Zero-dependency Rust static auditor and GitHub Action checking `.rt`, `.antt`, Bazel, and `*.verdict.axioms` files against `THREAT_MODEL.md` (vacuous contracts, `proved = False`, axioms, proof holes, FFI boundaries) with SARIF 2.1.0 and offline HTML output. Static analysis only; does not run AnTT.
 - [codeql-rattle](https://github.com/flisk-sh/codeql-rattle) - Lexer-based checks of Rattle sources and build files that report to GitHub code scanning.
 - [rattle-contract-review](https://github.com/TheTradoor/rattle-contract-review) - Extracts contracts with Rattle's own parser and diffs them between commits.
 - [Maracas](https://github.com/mysticriverx/maracas) - A merge gate that accepts an agent's change only if it proves against a locked spec and still matches the original C under differential fuzzing.
