@@ -123,6 +123,7 @@ This list is community-maintained and not affiliated with Anthropic.
 - [rattle-tls](https://github.com/danieljohnmorris/rattle-tls) - TLS 1.3 client and server library with AnTT contracts on its handshake state machine, record bounds, and X.509 policy; cryptography and transport I/O are built unproved.
 - [RiftGrep](https://github.com/canblmz1/riftgrep) - A Linux command-line search for fixed text in gzip-compressed logs, proved memory safe, with proved search kernels.
 - [LemmaDB](https://github.com/reachjalil/lemmadb) - A small PostgreSQL-compatible database in research preview, whose engine code is proved against its contracts; the SQL, file, and network layers are tested, not proved.
+- [RattlDOOM](https://github.com/SuarezPM/RattlDOOM) - The single-player game of Doom, proved free of panics and undefined behaviour, with twelve proved rules of the game and tests against Chocolate Doom.
 
 ### Proofs in AnTT
 
