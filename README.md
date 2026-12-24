@@ -1,5 +1,9 @@
 # Awesome Rattle [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Rattle: a diamondback rattlesnake whose rattle ends in an end-of-proof square" width="100%">
+</p>
+
 > A curated list of resources, guides, and tools for Rattle, Anthropic's verified systems programming language.
 
 Rattle is a Rust-like, dependently typed language from Anthropic for writing programs that are verified end to end, down to the bytes of the x86 executable. Functions carry `requires` and `ensures` contracts written in AnTT, Anthropic's dependent type theory and proof assistant, and verified compiler backends must prove they preserve the program's meaning. The release also includes a formal model of x86 processors and Linux processes in Lean and AnTT. It was published on December 17, 2026 as an Apache 2.0 research preview.
